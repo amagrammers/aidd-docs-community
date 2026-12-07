@@ -1,0 +1,3 @@
+# リポジトリ内は常に LF。作業ツリーの改行も LF に固定し、
+# 環境ごとの core.autocrlf 設定に左右されないようにする
+* text=auto eol=lf
